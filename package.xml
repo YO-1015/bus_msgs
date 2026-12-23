@@ -4,7 +4,7 @@
   <name>bus_msgs</name>
   <version>0.0.0</version>
   <description>Service definitions for CIT shuttle bus timetable</description>
-  <maintainer email="s25c1020kz@chibatech.ac.jp">okyuya</maintainer>
+  <maintainer email="s25c1020kz@chibatech.ac.jp">Yuya Okino</maintainer>
   <license>BSD-3-Clause</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
