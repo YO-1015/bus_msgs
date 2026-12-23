@@ -1,7 +1,5 @@
 # bus_msgs
 
-#![test](https://github.com/YO-1015/bus_msgs/actions/workflows/test.yml/badge.svg)
-
 千葉工業大学の2026年度冬季シャトルバスダイヤ検索パッケージ（`mypkg`）で使用する、カスタムサービス型を定義した ROS 2 パッケージです。
 
 ## サービス定義
